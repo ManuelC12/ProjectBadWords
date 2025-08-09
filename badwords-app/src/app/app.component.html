@@ -1,0 +1,29 @@
+<div class="shadow">
+  <div class="wrapper">
+    <div class="container">
+      <h2>Verificar Comentario</h2>
+      <form (ngSubmit)="checkBadWords()">
+        <label for="comment">Comentario:</label>
+        <textarea
+          id="comment"
+          [(ngModel)]="comment"
+          name="comment"
+          rows="4"
+          cols="40"
+          required
+        ></textarea>
+
+        <button type="submit">Verificar</button>
+      </form>
+
+      <div class="listComments">
+        <h3>Comentarios Verificados</h3>
+        <ul>
+          <li *ngFor="let comment of comments">
+            {{ comment }}
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>

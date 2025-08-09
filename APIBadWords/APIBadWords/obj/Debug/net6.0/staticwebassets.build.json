@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "YctZPde4tzg/aZRkmM1SQEUyFskefGZci5RVtsIwMog=",
+  "Source": "APIBadWords",
+  "BasePath": "_content/APIBadWords",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
